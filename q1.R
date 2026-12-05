@@ -1,14 +1,11 @@
-# =====================================================================
 # Homework 2 — Questão 1
-# Edmilson Oliveira Neto (555982)
-# Equipe (matrículas): 555982, 552384, 568235, 553539
+# Edmilson Oliveira Neto — Matrícula: 555982
+# Matrículas da equipe: 555982, 552384, 568235, 553539
+
 pdf("figuras_q1.pdf", width = 9, height = 4)
 
 fmt  <- function(x, d = 4) formatC(x, format = "f", digits = d, decimal.mark = ",", big.mark = ".")
 fmtE <- function(x, d = 3) sub("\\.", ",", formatC(x, format = "e", digits = d))
-sci  <- function(x, d = 2) {            # notação científica em LaTeX
-  e <- floor(log10(abs(x))); paste0(fmt(x / 10^e, d), " \\times 10^{", e, "}")
-}
 
 # ---------------------------------------------------------------
 # Parâmetros da equipe e semente (definida UMA única vez)
@@ -65,11 +62,11 @@ knitr::kable(tab2, booktabs = TRUE, align = "lccl",
 amostra <- rbinom(n, size = 1, prob = p)   # 50 Bernoulli(p) i.i.d.
 k       <- sum(amostra)
 p_hat   <- k / n
-# Verificação numérica com optimize(), como no slide de L18
+# Verificação numérica com optimize()
 minuslogL <- function(pp, x) -sum(dbinom(x, size = 1, prob = pp, log = TRUE))
 p_num   <- optimize(minuslogL, interval = c(0, 1), x = amostra)$minimum
-ep      <- sqrt(p_hat * (1 - p_hat) / n)              # erro padrão (L18)
-ic95    <- p_hat + c(-1, 1) * 1.96 * ep               # intervalo de 95% (L19)
+ep      <- sqrt(p_hat * (1 - p_hat) / n)              # erro padrão
+ic95    <- p_hat + c(-1, 1) * 1.96 * ep               # intervalo de 95%
 
 pp <- seq(0.01, 0.6, length.out = 400)
 par(mar = c(4.2, 4.2, 1, 1))
@@ -89,7 +86,6 @@ knitr::kable(tab3, booktabs = TRUE, align = "cccc",
              col.names = c("n", "Média de p-hat", "SD simulado de p-hat", "SD teórico sqrt(p(1-p)/n)"),
              caption = "Comportamento do MLE em 1.000 amostras simuladas para cada tamanho n.")
 
-## NA
 
 cat("\n===== RESUMO QUESTÃO 1 =====\n")
 cat(sprintf("p = %.3f | E(X) = %.2f | Var(X) = %.5f | SD(X) = %.4f\n", p, m, v, c0))
