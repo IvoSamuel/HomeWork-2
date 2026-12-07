@@ -1,6 +1,3 @@
-# Questão 3 HW 2
-# Aluno: Gabriel Duarte Gomes | Matricula: 568235 | Equipe (matrículas): 555982, 552384, 568235, 553539
-
 box_muller <- function(n_out) {
   k  <- ceiling(n_out / 2)          # nº de pares necessários
   u1 <- runif(k)
