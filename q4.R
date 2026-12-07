@@ -1,9 +1,3 @@
-# Homework 2 — Questão 4
-# Correlação de Pearson e regressão linear simples entre X (requisições) e T (temperatura)
-#
-# Dependência: requer q1.R no mesmo diretório (fornece p, n, m, c0 e set.seed).
-# Execução:  Rscript q4.R   (a partir do diretório HomeWork-2-main/)
-
 source("q1.R")   # parâmetros da equipe: p = 0,225, n = 50, m = E[X], c0 = SD[X], set.seed(568235)
 
 pdf("figuras_q4.pdf", width = 9, height = 4)
