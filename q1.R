@@ -1,7 +1,3 @@
-# Homework 2 — Questão 1
-# Edmilson Oliveira Neto — Matrícula: 555982
-# Matrículas da equipe: 555982, 552384, 568235, 553539
-
 pdf("figuras_q1.pdf", width = 9, height = 4)
 
 fmt  <- function(x, d = 4) formatC(x, format = "f", digits = d, decimal.mark = ",", big.mark = ".")
