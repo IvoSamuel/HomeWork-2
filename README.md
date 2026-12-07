@@ -53,3 +53,4 @@ install.packages("knitr")
 
 O relatório consolidado (`main.pdf`) com as 4 questões está disponível separadamente. O código R não está incluído no apêndice do PDF; ele está aqui neste repositório.
 
+ ˙ɐɹossǝɟoɹd opɐƃıɹqO
