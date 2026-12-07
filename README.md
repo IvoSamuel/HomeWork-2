@@ -1,56 +1,68 @@
-# HomeWork-2 — TI0111 (Estatística para Engenheiros)
+﻿# HomeWork-2 — TI0111 (Estatística para Engenheiros)
 
-Resolução do Homework 2: variáveis aleatórias discretas (Binomial e Poisson) e contínuas (Normal), estimação por máxima verossimilhança, método de Box-Muller e regressão linear simples, aplicada a um serviço web simulado. Todos os dados são **simulados**; não há base de dados externa.
+Resolução do Homework 2 sobre variáveis aleatórias,
+estimação e regressão linear simples.
 
 ## Equipe
 
 | Nome | Matrícula |
-|------|-----------|
-| Edmilson Oliveira Neto | 555982 |
+|---|---|
 | Denilson da Silva Pereira | 553539 |
 | Gabriel Duarte Gomes | 568235 |
-| (Ivo Samuel Rodrigues Pereira) | 552384 |
+| Ivo Samuel Rodrigues Pereira | 552384 |
+| Edmilson Oliveira Neto | 555982 |
 
 ## Arquivos
 
 | Arquivo | Descrição |
-|---------|-----------|
-| `q1.R` | Questão 1 — Distribuição Binomial de X, momentos, probabilidades e estimação de p por MLE |
-| `q2.R` | Questão 2 — Aproximação de Poisson para alertas críticos |
-| `q3.R` | Questão 3 — Temperatura da CPU (Normal) via Box-Muller e temperatura crítica Tcrit |
-| `q4.R` | Questão 4 — Correlação de Pearson e regressão linear simples entre X e T |
+|---|---|
+| q1.R | Distribuição Binomial e estimação de p |
+| q2.R | Aproximação de Poisson |
+| q3.R | Distribuição Normal e Box-Muller |
+| q4.R | Correlação e regressão linear simples |
 
 ## Parâmetros da equipe
 
-- Maior matrícula: **M = 568235**
-- Probabilidade: **p = 0,05 + (M mod 100) / 200 = 0,225**
-- Tamanho do lote: **n = 50**
-- Semente fixa: **set.seed(568235)**
-
-## Como executar
-
-```bash
-Rscript q1.R
-Rscript q2.R
-Rscript q3.R
-Rscript q4.R
-```
-
-- `q1.R` é autocontido.
-- `q2.R`, `q3.R` e `q4.R` fazem `source("q1.R")` para obter os parâmetros da equipe.
-- Cada script gera seu próprio PDF de figuras (`figuras_q1.pdf` … `figuras_q4.pdf`) e imprime um resumo numérico no console.
+- Maior matrícula: M = 568235
+- Probabilidade: p = 0,225
+- Tamanho do lote: n = 50
+- Semente: set.seed(568235)
 
 ## Dependências
 
-- R ≥ 4.0 (pacotes base `stats` e `graphics`)
-- `knitr` (para formatar tabelas com `knitr::kable`)
+- R
+- Pacote knitr
 
-```r
-install.packages("knitr")
-```
+Instalação do pacote:
 
-## Relatório final
+    install.packages("knitr")
 
-O relatório consolidado (`main.pdf`) com as 4 questões está disponível separadamente. O código R não está incluído no apêndice do PDF; ele está aqui neste repositório.
+## Como executar
 
- ˙ɐɹossǝɟoɹd opɐƃıɹqO
+Na pasta do projeto, execute:
+
+    Rscript q4.R
+
+Esse comando executa as quatro questões sequencialmente.
+A semente é definida uma única vez em q1.R, garantindo
+a reprodutibilidade dos resultados.
+
+Cada questão também pode ser executada individualmente,
+carregando automaticamente as questões anteriores.
+
+## Resultados
+
+Os scripts apresentam os resultados numéricos no terminal
+e geram os seguintes arquivos:
+
+- figuras_q1.pdf
+- figuras_q2.pdf
+- figuras_q3.pdf
+- figuras_q4.pdf
+
+Todos os dados utilizados são simulados.
+
+## Validação
+
+Os quatro scripts foram testados com R 4.6.1.
+Os resultados numéricos foram conferidos com o relatório.
