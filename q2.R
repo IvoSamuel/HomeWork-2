@@ -1,10 +1,3 @@
-# =======================================================
-# Homework 2 — Questão 2
-# Denilson da Silva Pereira(553539)
-# Equipe (matrículas): 555982, 552384, 568235, 553539
-
-# Item 1> Cálculo de N, p_alerta e lambda 
-#(aproximação de Poisson) 
 source("q1.R")
 pdf("figuras_q2.pdf", width =9, height =4)
 N <- round(m * 1e6)
